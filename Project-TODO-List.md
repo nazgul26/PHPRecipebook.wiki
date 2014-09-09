@@ -6,6 +6,7 @@ Phase 1 Conversion:
 * Shopping List - Save/Edit/Load/Print
 * Edit Recipe - basic features
 * Edit Recipe - Advanced (related Recipes)
+* Fix Restaurants - Missing table [Todd]
 
 Phase 2 Conversion:
 * Security - Basic Login and Page Restrictions
