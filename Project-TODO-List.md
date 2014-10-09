@@ -1,18 +1,17 @@
 Welcome to the PHPRecipebook Conversion.  The following are items yet to be done. Please add/remove as needed (collaborators only).
 
 Phase 1 Conversion:
-* Recipe Index - Move Actions to top and check all links. List what has to be done for each link [Todd]
 
 * Edit Recipe - basic features 
-       - Ingredients
+       - Autocomplete search for Ingredients / Related recipes.
+       - Delete of Ingredient/ Related Recipe
        - Re-order ingredients via drag
-       - Add X New ingredients
+       - Add X New ingredients / Related Recipes
        - Image Upload
 
 * Edit Recipe - Advanced (related Recipes)
 
 * Meal Planner - using JavaScript calendar
-
 
 * Shopping List 
        - Save/Edit/Load/Print 
