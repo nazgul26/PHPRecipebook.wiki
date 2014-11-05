@@ -3,13 +3,14 @@ Welcome to the PHPRecipebook Conversion.  The following are items yet to be done
 Phase 1 Conversion:
 
 * Edit Recipe - basic features 
-       - Autocomplete search for Ingredients / Related recipes.
-       - Delete of Ingredient/ Related Recipe
-       - Re-order ingredients via drag
-       - Add X New ingredients / Related Recipes
+       - Save of new Ingredients / Related recipes (figure out how CakePHP does update to list)
        - Image Upload
 
-* Edit Recipe - Advanced (related Recipes)
+* View Recipes
+       - Show Recipes details
+       - Print Mode
+       - Email
+       - Show Image
 
 * Meal Planner - using JavaScript calendar
 
