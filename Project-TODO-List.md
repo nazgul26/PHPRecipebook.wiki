@@ -3,7 +3,8 @@ Welcome to the PHPRecipebook Conversion.  The following are items yet to be done
 Phase 1 Conversion:
 
 * Edit Recipe - basic features 
-       - Image Upload
+       - Image Upload - using cakePHP-Upload plugin
+       - Image migration path to new Plugin method
 
 * View Recipes
        - Print Mode
