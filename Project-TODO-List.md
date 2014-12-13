@@ -2,14 +2,6 @@ Welcome to the PHPRecipebook Conversion.  The following are items yet to be done
 
 Phase 1 Conversion:
 
-* Edit Recipe - basic features 
-       - Image Upload - using cakePHP-Upload plugin
-       - Image migration path to new Plugin method
-
-* View Recipes
-       - Print Mode
-       - Show Image
-
 * Meal Planner - using JavaScript calendar
 
 * Shopping List 
@@ -19,13 +11,18 @@ Phase 1 Conversion:
        - Combine of ingredients by Units
        - Print View 
 
+* Edit Recipe - basic features 
+       - Image migration path to new Plugin method
+       - Delete/Replace Image: Bug in Upload plugin. Create workaround.
+
+* View Recipes
+       - Print Mode
+       - Preview of Image, select thumbnail
 * Security - Basic Login and Page Restrictions
 * Rating / Reviews (requires working login)
-* Open ID Login Support
 * Import / Export Recipes 
       - Meal Master Format import
 * Mobile layout
 * Email/Share options
 * Find Recipes with X ingredient(s).
-
-
+* Integration with Online Grocery site(s).
