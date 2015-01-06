@@ -2,7 +2,10 @@ Welcome to the PHPRecipebook Conversion.  The following are items yet to be done
 
 Phase 1 Conversion:
 
-* Meal Planner - using JavaScript calendar
+* Security - Basic Login and Page Restrictions
+
+* Meal Planner 
+       - Repeat meal for X days
 
 * Shopping List 
        - Save/Edit/Load/Print 
@@ -18,8 +21,9 @@ Phase 1 Conversion:
 * View Recipes
        - Print Mode
        - Preview of Image, select thumbnail
-* Security - Basic Login and Page Restrictions
+
 * Rating / Reviews (requires working login)
+
 * Import / Export Recipes 
       - Meal Master Format import
 * Mobile layout
