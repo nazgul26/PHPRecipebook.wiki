@@ -2,13 +2,11 @@ Welcome to the PHPRecipebook Conversion.  The following are items yet to be done
 
 Phase 1 Conversion:
 
-* Security - Basic Login and Page Restrictions
-
 * Meal Planner 
        - Repeat meal for X days
 
 * Shopping List 
-       - Save/Edit/Load/Print 
+       - Make a Step process.  Step 1 add items. Step 2: select what you already have. Step 3: Shop (ability to remove items as you go)
        - Add From Recipes
        - Quick add of Ingredient
        - Combine of ingredients by Units
