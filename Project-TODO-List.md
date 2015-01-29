@@ -7,8 +7,6 @@ Phase 1 Conversion:
 
 * Shopping List 
        - Make a Step process.  Step 1 add items. Step 2: select what you already have. Step 3: Shop (ability to remove items as you go)
-       - Add From Recipes
-       - Quick add of Ingredient
        - Combine of ingredients by Units
        - Print View 
 
