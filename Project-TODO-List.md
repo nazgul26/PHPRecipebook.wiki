@@ -11,8 +11,8 @@ Phase 1 Conversion:
        - Clear list on 'Complete' for both instore and online
        - Scale recipes
        - Include required related recipes
-      -  Sort into store sections based on selected store.
-      -  Optionals - option to include optionals. Show but not not progress to next screen unless checked.
+       - Sort into store sections based on selected store.
+       - Optionals - option to include optionals. Show but not not progress to next screen unless checked.
 
 * Admin Screen for Store locations
 
