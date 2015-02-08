@@ -4,18 +4,26 @@ Phase 1 Conversion:
 
 * Meal Planner 
        - Repeat meal for X days
+       - Add recipes to shopping list
+       - Remember day last on in localStorage so return to meal planner will put you right back there.
 
 * Shopping List 
-       - Make a Step process.  Step 1 add items. Step 2: select what you already have. Step 3: Shop (ability to remove items as you go)
-       - Combine of ingredients by Units
-       - Print View 
+       - Clear list on 'Complete' for both instore and online
+       - Scale recipes
+       - Include required related recipes
+      -  Sort into store sections based on selected store.
+      -  Optionals - option to include optionals. Show but not not progress to next screen unless checked.
+
+* Admin Screen for Store locations
+
+* Vendors (online grocery stores) Admin 
+       - Cleanup default view/controller. Combine add/edit...etc.
 
 * Edit Recipe - basic features 
        - Image migration path to new Plugin method
        - Delete/Replace Image: Bug in Upload plugin. Create workaround.
 
 * View Recipes
-       - Print Mode
        - Preview of Image, select thumbnail
 
 * Rating / Reviews (requires working login)
@@ -25,4 +33,3 @@ Phase 1 Conversion:
 * Mobile layout
 * Email/Share options
 * Find Recipes with X ingredient(s).
-* Integration with Online Grocery site(s).
