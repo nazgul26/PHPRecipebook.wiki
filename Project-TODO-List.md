@@ -1,6 +1,8 @@
 Welcome to the PHPRecipebook Conversion.  The following are items yet to be done. Please add/remove as needed (collaborators only).
 
 Phase 1 Conversion:
+* Navigation
+       - Use bread crumbs to Index -> edit navigation.
 
 * Meal Planner 
        - Repeat meal for X days
@@ -8,7 +10,6 @@ Phase 1 Conversion:
        - Remember day last on in localStorage so return to meal planner will put you right back there.
 
 * Shopping List 
-       - Clear list on 'Complete' for both instore and online
        - Scale recipes
        - Include required related recipes
        - Sort into store sections based on selected store.
