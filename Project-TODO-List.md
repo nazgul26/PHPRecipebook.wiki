@@ -1,16 +1,16 @@
 Welcome to the PHPRecipebook Conversion.  The following are items yet to be done. Please add/remove as needed (collaborators only).
 
 Phase 1 Conversion:
-* Navigation on Admin Screens
-       - Use bread crumbs to Index -> edit navigation.
-
-* Meal Planner 
-       - Add current week Recipes to shopping list
 
 * Shopping List 
-       - Scale recipes
-       - Include required related recipes
        - Optionals - option to include optionals. Show but not not progress to next screen unless checked.
+       - View link for recipes.
+
+* Recipes
+       - View Related recipes not showing.
+       - Optional ingredients show as such
+       - Work on formating
+       - Preview of Image, select thumbnail
 
 * Admin Screen for Store locations
 
@@ -21,9 +21,6 @@ Phase 1 Conversion:
 * Edit Recipe - basic features 
        - Image migration path to new Plugin method
        - Delete/Replace Image: Bug in Upload plugin. Create workaround.
-
-* View Recipes
-       - Preview of Image, select thumbnail
 
 * Rating / Reviews (requires working login)
 
