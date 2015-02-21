@@ -2,21 +2,25 @@ Welcome to the PHPRecipebook Conversion.  The following are items yet to be done
 
 Phase 1 Conversion:
 
-* Shopping List 
-       - Optionals - option to include optionals. Show but not not progress to next screen unless checked.
-       - View link for recipes.
-
 * Recipes
        - View Related recipes not showing.
        - Optional ingredients show as such
        - Work on formating
        - Preview of Image, select thumbnail
 
+* User 
+       - New User creation option to copy ingredients over (from Admin)
+       - Options with some settings like meal planner start date
+
 * Admin Screen for Store locations
 
 * Vendors (online grocery stores) Admin 
        - Fix Vendor Products page.
        - Cleanup default view/controller. Combine add/edit...etc
+
+* Shopping List 
+       - Optionals - option to include optionals.
+       - Show that a required recipe was brought in a req of another.  Some kind of hint/help box/tip.
 
 * Edit Recipe - basic features 
        - Image migration path to new Plugin method
