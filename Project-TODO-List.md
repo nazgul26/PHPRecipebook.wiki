@@ -2,15 +2,9 @@ Welcome to the PHPRecipebook Conversion.  The following are items yet to be done
 
 Phase 1 Conversion:
 
-* Recipes
-       - View Related recipes not showing.
-       - Optional ingredients show as such
-       - Work on formating
-       - Preview of Image, select thumbnail
-
 * User 
+       - Do not allow Edit for users not authorized (implemented isOwnedBy)
        - New User creation option to copy ingredients over (from Admin)
-       - Options with some settings like meal planner start date
 
 * Admin Screen for Store locations
 
@@ -22,7 +16,9 @@ Phase 1 Conversion:
        - Optionals - option to include optionals.
        - Show that a required recipe was brought in a req of another.  Some kind of hint/help box/tip.
 
-* Edit Recipe - basic features 
+* Recipes
+       - Optional ingredients show as such
+       - Preview of Image, select thumbnail
        - Image migration path to new Plugin method
        - Delete/Replace Image: Bug in Upload plugin. Create workaround.
 
