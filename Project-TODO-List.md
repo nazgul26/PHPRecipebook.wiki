@@ -3,7 +3,6 @@ Welcome to the PHPRecipebook Conversion.  The following are items yet to be done
 Phase 1 Conversion:
 
 * User 
-       - Do not allow Edit for users not authorized (implemented isOwnedBy)
        - New User creation option to copy ingredients over (from Admin)
 
 * Admin Screen for Store locations
