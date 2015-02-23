@@ -7,6 +7,7 @@ Phase 1 Conversion:
       - Create sample initial data scripts
       - push to Heroku
       - Push to Azure
+      - Create setup page
 
 * User 
        - New User creation option to copy ingredients over (from Admin)
