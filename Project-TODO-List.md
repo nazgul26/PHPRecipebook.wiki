@@ -2,6 +2,12 @@ Welcome to the PHPRecipebook Conversion.  The following are items yet to be done
 
 Phase 1 Conversion:
 
+* Publish
+      - Create PSQL Schema
+      - Create sample initial data scripts
+      - push to Heroku
+      - Push to Azure
+
 * User 
        - New User creation option to copy ingredients over (from Admin)
 
@@ -12,7 +18,6 @@ Phase 1 Conversion:
        - Show that a required recipe was brought in a req of another.  Some kind of hint/help box/tip.
 
 * Recipes
-       - A-Z links on index
        - Optional ingredients show as such
        - Preview of Image, select thumbnail
        - Image migration path to new Plugin method
