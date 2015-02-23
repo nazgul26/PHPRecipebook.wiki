@@ -7,15 +7,12 @@ Phase 1 Conversion:
 
 * Admin Screen for Store locations
 
-* Vendors (online grocery stores) Admin 
-       - Fix Vendor Products page.
-       - Cleanup default view/controller. Combine add/edit...etc
-
 * Shopping List 
        - Optionals - option to include optionals.
        - Show that a required recipe was brought in a req of another.  Some kind of hint/help box/tip.
 
 * Recipes
+       - A-Z links on index
        - Optional ingredients show as such
        - Preview of Image, select thumbnail
        - Image migration path to new Plugin method
@@ -25,5 +22,6 @@ Phase 1 Conversion:
 
 * Import / Export Recipes 
       - Meal Master Format import
+
 * Mobile layout
 * Find Recipes with X ingredient(s).
