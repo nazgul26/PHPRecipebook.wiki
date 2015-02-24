@@ -2,6 +2,8 @@ Welcome to the PHPRecipebook Conversion.  The following are items yet to be done
 
 Phase 1 Conversion:
 
+* Shopping list bug - Changing vendors does not change action url.
+
 * Publish
       - Create PSQL Schema
       - Create sample initial data scripts
