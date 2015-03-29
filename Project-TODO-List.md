@@ -4,10 +4,6 @@ Phase 1 Conversion:
 
 * Shopping list bug - Changing vendors does not change action url.
 
-* Publish
-      - push to Heroku
-      - Push to Azure
-
 * User 
        - New User creation option to copy ingredients over (from Admin)
 
@@ -19,9 +15,7 @@ Phase 1 Conversion:
 
 * Recipes
        - Optional ingredients show as such
-       - Preview of Image, select thumbnail
        - Image migration path to new Plugin method
-       - Delete/Replace Image: Bug in Upload plugin. Create workaround.
 
 * Rating / Reviews (requires working login)
 
