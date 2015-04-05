@@ -14,7 +14,6 @@ Phase 1 Conversion:
        - Show that a required recipe was brought in a req of another.  Some kind of hint/help box/tip.
 
 * Recipes
-       - Optional ingredients show as such
        - Image migration path to new Plugin method
 
 * Rating / Reviews (requires working login)
