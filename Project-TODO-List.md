@@ -1,13 +1,4 @@
-Welcome to the PHPRecipebook Conversion.  The following are items yet to be done. Please add/remove as needed (collaborators only).
-
-Phase 1 Conversion:
-
-* Shopping list bug - Changing vendors does not change action url.
-
-* User 
-       - New User creation option to copy ingredients over (from Admin)
-
-* Admin Screen for Store locations
+Welcome to the PHPRecipebook Rewrite.  The following are items yet to be done:
 
 * Shopping List 
        - Optionals - option to include optionals.
@@ -22,4 +13,10 @@ Phase 1 Conversion:
       - Meal Master Format import
 
 * Mobile layout
+
 * Find Recipes with X ingredient(s).
+
+* Shopping list bug - Changing vendors does not change action url.
+
+* Admin Screen for Store locations
+
