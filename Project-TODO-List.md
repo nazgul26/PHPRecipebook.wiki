@@ -1,16 +1,10 @@
 Welcome to the PHPRecipebook Rewrite.  The following are items yet to be done:
 
 * Shopping List 
-       - Optionals - option to include optionals.
+       - Random selection of an item that has multiple options from online vendor (i.e. pick random cereal each week).
+       - Test another vendor like NetGrocer
+       - Optionals - option to include optionals or not.
        - Show that a required recipe was brought in a req of another.  Some kind of hint/help box/tip.
-
-* Recipes
-       - Image migration path to new Plugin method
-
-* Rating / Reviews (requires working login)
-
-* Import / Export Recipes 
-      - Meal Master Format import
 
 * Mobile layout
 
